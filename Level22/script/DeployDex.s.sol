@@ -10,10 +10,9 @@ contract DeployDex is Script {
 
     function run() external returns (Dex dex) {
         vm.startPrank(owner);
-        vm.startBroadcast();
         dex = new Dex();
-        vm.stopBroadcast();
-        return dex;
         vm.stopPrank();
+
+        return dex;
     }
 }
